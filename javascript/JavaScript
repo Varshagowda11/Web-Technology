@@ -2272,3 +2272,91 @@ Important Points:
 * Function declarations can be called before their declaration.
 
 Next topic: 17. Temporal Dead Zone (TDZ).
+### 17\. Temporal Dead Zone (TDZ) in JavaScript
+
+Temporal Dead Zone (TDZ) is the time between entering a scope and declaring/initializing a `let` or `const` variable.
+
+During this period, we cannot access the variable.
+
+### 1\. TDZ with `let`
+
+Example:
+
+```javascript
+console.log(a);
+
+let a = 10;
+
+console.log(a);
+```
+
+Output:
+
+```text
+ReferenceError: Cannot access 'a' before initialization
+```
+
+Here:
+
+* `let a` is hoisted.
+
+* But it is not initialized immediately.
+
+* Before `let a = 10`, the variable is in the TDZ.
+
+* After initialization, we can access it.
+
+### 2\. TDZ with `const`
+
+Example:
+
+```javascript
+console.log(b);
+
+const b = 20;
+```
+
+Output:
+
+```text
+ReferenceError: Cannot access 'b' before initialization
+```
+
+`const` also has a Temporal Dead Zone.
+
+### 3\. Example Without TDZ Error
+
+```javascript
+let a = 10;
+const b = 20;
+
+console.log(a);
+console.log(b);
+```
+
+Output:
+
+```text
+10
+20
+```
+
+### Difference Between `var`, `let` and `const`
+
+| Keyword | Before declaration   |
+| ------- | -------------------- |
+| var     | Returns undefined    |
+| let     | Gives ReferenceError |
+| const   | Gives ReferenceError |
+
+### Important Points
+
+* TDZ applies to `let` and `const`.
+
+* Variables cannot be accessed before initialization.
+
+* `var` does not have a TDZ.
+
+* TDZ helps prevent accessing variables before they are ready.
+
+Next topic: 18. JavaScript Strings.
