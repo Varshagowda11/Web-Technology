@@ -2360,3 +2360,134 @@ Output:
 * TDZ helps prevent accessing variables before they are ready.
 
 Next topic: 18. JavaScript Strings.
+
+### 18\. Strings in JavaScript
+
+A String is a data type used to store text or a sequence of characters.
+
+Examples: `"Hello"`, `"JavaScript"`, `"Varsha"`.
+
+### 1\. Creating a String
+
+JavaScript supports three ways to create strings.
+
+1\. Single Quotes
+
+```javascript
+let name = 'Varsha';
+console.log(name);
+```
+
+2\. Double Quotes
+
+```javascript
+let name = "Varsha";
+console.log(name);
+```
+
+3\. Backticks
+
+```javascript
+let name = `Varsha`;
+console.log(name);
+```
+
+Output:
+
+```text
+Varsha
+```
+
+### 2\. String Concatenation
+
+Combining two or more strings using the `+` operator is called string concatenation.
+
+Example:
+
+```javascript
+let firstName = "Varsha";
+let lastName = "S";
+
+let fullName = firstName + " " + lastName;
+
+console.log(fullName);
+```
+
+Output:
+
+```text
+Varsha S
+```
+
+### 3\. String Length
+
+The `length` property is used to find the number of characters in a string.
+
+Example:
+
+```javascript
+let str = "JavaScript";
+
+console.log(str.length);
+```
+
+Output:
+
+```text
+10
+```
+
+### 4\. Accessing Characters
+
+We can access individual characters using their index.
+
+Index starts from `0`.
+
+Example:
+
+```javascript
+let str = "JavaScript";
+
+console.log(str[0]);
+console.log(str[1]);
+console.log(str[2]);
+```
+
+Output:
+
+```text
+J
+a
+v
+```
+
+### 5\. Template Literals
+
+Template literals use backticks (`` ` ``) and `${}` to insert variables inside a string.
+
+Example:
+
+```javascript
+let name = "Varsha";
+let age = 22;
+
+console.log(`My name is ${name} and my age is ${age}`);
+```
+
+Output:
+
+```text
+My name is Varsha and my age is 22
+```
+
+### Important Points
+
+* Strings are written inside single quotes, double quotes or backticks.
+
+* String indexing starts from `0`.
+
+* `length` gives the number of characters.
+
+* Strings are immutable, meaning their individual characters cannot be changed directly.
+
+Next topic: 19. JavaScript String Methods.
