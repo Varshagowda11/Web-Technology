@@ -2491,3 +2491,85 @@ My name is Varsha and my age is 22
 * Strings are immutable, meaning their individual characters cannot be changed directly.
 
 Next topic: 19. JavaScript String Methods.
+
+### 19\. JavaScript Strings – First 3 Concepts
+
+### 1\. What is a String?
+
+A String is a data type used to store text or a sequence of characters.
+
+Example:
+
+```javascript
+let name = "Varsha";
+
+console.log(name);
+```
+
+Output:
+
+```text
+Varsha
+```
+
+### 2\. Creating a String
+
+JavaScript supports three ways to create strings.
+
+1\. Single Quotes
+
+```javascript
+let str = 'Hello';
+console.log(str);
+```
+
+2\. Double Quotes
+
+```javascript
+let str = "Hello";
+console.log(str);
+```
+
+3\. Backticks
+
+```javascript
+let str = `Hello`;
+console.log(str);
+```
+
+Output:
+
+```text
+Hello
+```
+
+### 3\. String Concatenation
+
+Combining two or more strings using the `+` operator is called string concatenation.
+
+Example:
+
+```javascript
+let firstName = "Varsha";
+let lastName = "S";
+
+let fullName = firstName + " " + lastName;
+
+console.log(fullName);
+```
+
+Output:
+
+```text
+Varsha S
+```
+
+Important Points:
+
+* Strings store text.
+
+* Strings can use single quotes, double quotes or backticks.
+
+* The `+` operator joins strings.
+
+Next: String length, accessing characters and template literals.
