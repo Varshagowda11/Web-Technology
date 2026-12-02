@@ -2573,3 +2573,74 @@ Important Points:
 * The `+` operator joins strings.
 
 Next: String length, accessing characters and template literals.
+
+### JavaScript Strings – 4 to 6
+
+### 4\. String Length
+
+* `length` is used to find the number of characters in a string.
+
+* It also counts spaces.
+
+```javascript
+let str = "Hello World";
+
+console.log(str.length);
+```
+
+Output:
+
+```text
+11
+```
+
+### 5\. Accessing Characters
+
+* We can access individual characters using their index.
+
+* Index starts from 0.
+
+```javascript
+let str = "Hello";
+
+console.log(str[0]);
+console.log(str[1]);
+console.log(str[4]);
+```
+
+Output:
+
+```text
+H
+e
+o
+```
+
+### 6\. Template Literals
+
+* Template literals are used to insert variables and expressions inside a string.
+
+* They use backticks (`` ` ``) instead of quotes.
+
+* `${}` is used to insert variables.
+
+```javascript
+let name = "Varsha";
+let age = 22;
+
+console.log(`My name is ${name} and my age is ${age}`);
+```
+
+Output:
+
+```text
+My name is Varsha and my age is 22
+```
+
+Remember:
+
+* `length` → Counts characters.
+
+* `str[index]` → Accesses a character.
+
+* Backticks → Used for template literals.
