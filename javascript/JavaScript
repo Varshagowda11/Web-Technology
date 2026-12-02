@@ -2644,3 +2644,88 @@ Remember:
 * `str[index]` → Accesses a character.
 
 * Backticks → Used for template literals.
+
+### 19\. JavaScript Strings – Next 3 Concepts
+
+### 4\. String Length
+
+The `length` property is used to find the total number of characters in a string, including spaces.
+
+Example:
+
+```javascript
+let str = "JavaScript";
+
+console.log(str.length);
+```
+
+Output:
+
+```text
+10
+```
+
+### 5\. Accessing Characters
+
+We can access individual characters in a string using their index.
+
+* Index starts from `0`.
+
+* First character = index `0`.
+
+* Second character = index `1`.
+
+Example:
+
+```javascript
+let str = "JavaScript";
+
+console.log(str[0]);
+console.log(str[1]);
+console.log(str[2]);
+```
+
+Output:
+
+```text
+J
+a
+v
+```
+
+### 6\. Template Literals
+
+Template literals allow us to insert variables and expressions inside a string.
+
+* They use backticks (`` ` ``).
+
+* `${}` is used to insert variables or expressions.
+
+Example:
+
+```javascript
+let name = "Varsha";
+let age = 22;
+
+console.log(`My name is ${name}`);
+console.log(`My age is ${age}`);
+console.log(`Next year I will be ${age + 1}`);
+```
+
+Output:
+
+```text
+My name is Varsha
+My age is 22
+Next year I will be 23
+```
+
+Important Points:
+
+* `length` counts all characters, including spaces.
+
+* String indexing starts from `0`.
+
+* Template literals use backticks and `${}`.
+
+Next: String methods – first 3 (`toUpperCase()`, `toLowerCase()`, `charAt()`).
