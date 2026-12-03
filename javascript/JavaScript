@@ -2729,3 +2729,73 @@ Important Points:
 * Template literals use backticks and `${}`.
 
 Next: String methods – first 3 (`toUpperCase()`, `toLowerCase()`, `charAt()`).
+
+### 19\. JavaScript String Methods – Next 3
+
+### 7\. `toUpperCase()`
+
+Converts all characters in a string into uppercase letters.
+
+Example:
+
+```javascript
+let str = "javascript";
+
+console.log(str.toUpperCase());
+```
+
+Output:
+
+```text
+JAVASCRIPT
+```
+
+### 8\. `toLowerCase()`
+
+Converts all characters in a string into lowercase letters.
+
+Example:
+
+```javascript
+let str = "JAVASCRIPT";
+
+console.log(str.toLowerCase());
+```
+
+Output:
+
+```text
+javascript
+```
+
+### 9\. `charAt()`
+
+Returns the character at a specified index.
+
+Example:
+
+```javascript
+let str = "JavaScript";
+
+console.log(str.charAt(0));
+console.log(str.charAt(4));
+console.log(str.charAt(6));
+```
+
+Output:
+
+```text
+J
+S
+r
+```
+
+Important Points:
+
+* `toUpperCase()` – Converts to uppercase.
+
+* `toLowerCase()` – Converts to lowercase.
+
+* `charAt()` – Returns a character at a particular index.
+
+Next: `indexOf()`, `lastIndexOf()` and `includes()`.
