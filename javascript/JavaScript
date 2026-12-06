@@ -2799,3 +2799,79 @@ Important Points:
 * `charAt()` – Returns a character at a particular index.
 
 Next: `indexOf()`, `lastIndexOf()` and `includes()`.
+
+## **19. JavaScript String Methods – Next 3**
+
+### **10.&#x20;**`indexOf()`
+
+Returns the index of the first occurrence of a specified character or word.
+
+**Example:**
+
+```
+let str = "JavaScript";
+
+console.log(str.indexOf("a"));
+console.log(str.indexOf("S"));
+console.log(str.indexOf("Python"));
+```
+
+**Output:**
+
+```
+1
+4
+-1
+```
+
+If the value is not found, it returns `-1`.
+
+### **11.&#x20;**`lastIndexOf()`
+
+Returns the index of the last occurrence of a specified character or word.
+
+**Example:**
+
+```
+let str = "JavaScript";
+
+console.log(str.lastIndexOf("a"));
+console.log(str.lastIndexOf("S"));
+```
+
+**Output:**
+
+```
+3
+4
+```
+
+### **12.&#x20;**`includes()`
+
+Checks whether a particular character or word is present in a string.
+
+It returns `true` or `false`.
+
+**Example:**
+
+```
+let str = "JavaScript";
+
+console.log(str.includes("Script"));
+console.log(str.includes("Python"));
+```
+
+**Output:**
+
+```
+true
+false
+```
+
+### **Important Points**
+
+- `indexOf()` – Finds the first occurrence.
+- `lastIndexOf()` – Finds the last occurrence.
+- `includes()` – Checks whether a value exists in a string.
+
+**Next:&#x20;**`slice()`**,&#x20;**`substring()`**&#x20;and&#x20;**`replace()`**.**
