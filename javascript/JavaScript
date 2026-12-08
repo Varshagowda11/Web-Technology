@@ -3069,3 +3069,115 @@ console.log(str.split(" "));
 String methods completed
 
 **Next topic: JavaScript Arrays – First 3 concepts.**
+
+### 20\. JavaScript Arrays – Next 3 Concepts
+
+### 4\. Array Length
+
+The `length` property is used to find the total number of elements in an array.
+
+Example:
+
+```javascript
+let fruits = ["Apple", "Banana", "Mango", "Orange"];
+
+console.log(fruits.length);
+```
+
+Output:
+
+```text
+4
+```
+
+### 5\. Adding Elements to an Array
+
+We can add elements using two methods.
+
+1\. `push()`
+
+Adds an element at the end of an array.
+
+```javascript
+let fruits = ["Apple", "Banana"];
+
+fruits.push("Mango");
+
+console.log(fruits);
+```
+
+Output:
+
+```text
+[ 'Apple', 'Banana', 'Mango' ]
+```
+
+2\. `unshift()`
+
+Adds an element at the beginning of an array.
+
+```javascript
+let fruits = ["Apple", "Banana"];
+
+fruits.unshift("Mango");
+
+console.log(fruits);
+```
+
+Output:
+
+```text
+[ 'Mango', 'Apple', 'Banana' ]
+```
+
+### 6\. Removing Elements from an Array
+
+We can remove elements using two methods.
+
+1\. `pop()`
+
+Removes the last element from an array.
+
+```javascript
+let fruits = ["Apple", "Banana", "Mango"];
+
+fruits.pop();
+
+console.log(fruits);
+```
+
+Output:
+
+```text
+[ 'Apple', 'Banana' ]
+```
+
+2\. `shift()`
+
+Removes the first element from an array.
+
+```javascript
+let fruits = ["Apple", "Banana", "Mango"];
+
+fruits.shift();
+
+console.log(fruits);
+```
+
+Output:
+
+```text
+[ 'Banana', 'Mango' ]
+```
+
+### Important Points
+
+| Method    | Purpose                       |
+| --------- | ----------------------------- |
+| length    | Finds the number of elements  |
+| push()    | Adds element at the end       |
+| unshift() | Adds element at the beginning |
+| pop()     | Removes the last element      |
+| shift()   | Removes the first element     |
+
+Next: `indexOf()`, `includes()` and `slice()` in arrays.
