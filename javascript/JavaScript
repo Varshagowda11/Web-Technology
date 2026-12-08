@@ -2978,3 +2978,94 @@ Important Points:
 * `replace()` – Replaces matching text.
 
 Next: `trim()`, `concat()` and `split()`.
+
+## **19. JavaScript String Methods – Last 3**
+
+### **16.&#x20;**`trim()`
+
+The `trim()` method removes extra spaces from the beginning and end of a string.
+
+**Example:**
+
+```
+let str = "  Hello World  ";
+
+console.log(str.trim());
+```
+
+**Output:**
+
+```
+Hello World
+```
+
+Note: It does not remove spaces between words.
+
+### **17.&#x20;**`concat()`
+
+The `concat()` method is used to join two or more strings.
+
+**Syntax:**
+
+```
+string1.concat(string2);
+```
+
+**Example:**
+
+```
+let a = "Hello";
+let b = "World";
+
+console.log(a.concat(" ", b));
+```
+
+**Output:**
+
+```
+Hello World
+```
+
+### **18.&#x20;**`split()`
+
+The `split()` method converts a string into an array based on a separator.
+
+**Example:**
+
+```
+let str = "Java,Python,JavaScript";
+
+console.log(str.split(","));
+```
+
+**Output:**
+
+```
+[ 'Java', 'Python', 'JavaScript' ]
+```
+
+Another example:
+
+```
+let str = "Hello World";
+
+console.log(str.split(" "));
+```
+
+**Output:**
+
+```
+[ 'Hello', 'World' ]
+```
+
+### **Important Points**
+
+| Method     | Purpose                             |
+| ---------- | ----------------------------------- |
+| `trim()`   | Removes beginning and ending spaces |
+| `concat()` | Joins strings                       |
+| `split()`  | Converts a string into an array     |
+
+String methods completed
+
+**Next topic: JavaScript Arrays – First 3 concepts.**
