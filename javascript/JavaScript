@@ -3271,3 +3271,101 @@ Output:
 | slice()    | Extracts a portion of an array   |
 
 Next: `splice()`, `join()` and `reverse()` in arrays.
+
+### 20\. JavaScript Arrays – Next 3 Concepts
+
+### 10\. `splice()`
+
+The `splice()` method is used to add, remove or replace elements in an array.
+
+Syntax:
+
+```javascript
+array.splice(start, deleteCount, item1, item2);
+```
+
+Example 1: Removing elements
+
+```javascript
+let fruits = ["Apple", "Banana", "Mango", "Orange"];
+
+fruits.splice(1, 2);
+
+console.log(fruits);
+```
+
+Output:
+
+```text
+[ 'Apple', 'Orange' ]
+```
+
+Example 2: Adding elements
+
+```javascript
+let fruits = ["Apple", "Orange"];
+
+fruits.splice(1, 0, "Banana", "Mango");
+
+console.log(fruits);
+```
+
+Output:
+
+```text
+[ 'Apple', 'Banana', 'Mango', 'Orange' ]
+```
+
+### 11\. `join()`
+
+The `join()` method converts array elements into a single string.
+
+We can specify a separator.
+
+Example:
+
+```javascript
+let fruits = ["Apple", "Banana", "Mango"];
+
+console.log(fruits.join(" "));
+console.log(fruits.join(","));
+```
+
+Output:
+
+```text
+Apple Banana Mango
+Apple,Banana,Mango
+```
+
+### 12\. `reverse()`
+
+The `reverse()` method reverses the order of elements in an array.
+
+Example:
+
+```javascript
+let numbers = [10, 20, 30, 40, 50];
+
+numbers.reverse();
+
+console.log(numbers);
+```
+
+Output:
+
+```text
+[ 50, 40, 30, 20, 10 ]
+```
+
+### Important Points
+
+| Method    | Purpose                            |
+| --------- | ---------------------------------- |
+| splice()  | Adds, removes or replaces elements |
+| join()    | Converts an array into a string    |
+| reverse() | Reverses array elements            |
+
+Remember: `splice()` and `reverse()` modify the original array.
+
+Next: `forEach()`, `map()` and `filter()` in JavaScript arrays.
