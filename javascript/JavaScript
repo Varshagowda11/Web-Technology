@@ -3369,3 +3369,122 @@ Output:
 Remember: `splice()` and `reverse()` modify the original array.
 
 Next: `forEach()`, `map()` and `filter()` in JavaScript arrays.
+
+### 20\. JavaScript Arrays – Next 3 Concepts
+
+### 13\. `forEach()`
+
+The `forEach()` method is used to execute a function once for each element in an array.
+
+It does not return a new array.
+
+Example:
+
+```javascript
+let numbers = [10, 20, 30, 40];
+
+numbers.forEach(function(num) {
+    console.log(num);
+});
+```
+
+Output:
+
+```text
+10
+20
+30
+40
+```
+
+Using arrow function:
+
+```javascript
+let numbers = [10, 20, 30];
+
+numbers.forEach(num => console.log(num));
+```
+
+### 14\. `map()`
+
+The `map()` method creates a new array by performing an operation on every element of the original array.
+
+Example:
+
+```javascript
+let numbers = [1, 2, 3, 4];
+
+let result = numbers.map(function(num) {
+    return num * 2;
+});
+
+console.log(result);
+```
+
+Output:
+
+```text
+[ 2, 4, 6, 8 ]
+```
+
+Using arrow function:
+
+```javascript
+let numbers = [1, 2, 3, 4];
+
+let result = numbers.map(num => num * 2);
+
+console.log(result);
+```
+
+### 15\. `filter()`
+
+The `filter()` method creates a new array containing only the elements that satisfy a given condition.
+
+Example:
+
+```javascript
+let numbers = [10, 15, 20, 25, 30];
+
+let result = numbers.filter(function(num) {
+    return num > 20;
+});
+
+console.log(result);
+```
+
+Output:
+
+```text
+[ 25, 30 ]
+```
+
+Using arrow function:
+
+```javascript
+let numbers = [10, 15, 20, 25, 30];
+
+let result = numbers.filter(num => num > 20);
+
+console.log(result);
+```
+
+### Difference Between `forEach()`, `map()` and `filter()`
+
+| Method    | Purpose                               | Returns new array? |
+| --------- | ------------------------------------- | ------------------ |
+| forEach() | Executes a function for each element  | No                 |
+| map()     | Transforms each element               | Yes                |
+| filter()  | Selects elements based on a condition | Yes                |
+
+### Important Points
+
+* `forEach()` – Performs an operation on each element.
+
+* `map()` – Creates a new array with modified values.
+
+* `filter()` – Creates a new array with matching values.
+
+* `map()` and `filter()` do not modify the original array by themselves.
+
+Next: `find()`, `findIndex()` and `reduce()` in JavaScript arrays.
